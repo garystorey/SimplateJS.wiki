@@ -185,5 +185,7 @@ http://codepen.io/garystorey/pen/QyJpbr
 
 <p>&nbsp;</p>
 *****
+
 ## License
+
 Code released under [MIT](https://opensource.org/licenses/MIT) license.  

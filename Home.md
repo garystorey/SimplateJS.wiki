@@ -45,7 +45,8 @@ Link to SimplateJS in your HTML:
 <script src="/path/to/simplate.min.js"></script>
 ```
 <p>&nbsp;</p>
-*****
+
+
 ## API
 
 SimplateJS has three methods: **get** , **set** and **has**.

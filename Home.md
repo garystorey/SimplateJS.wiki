@@ -60,10 +60,11 @@ You create a new template using the **set** method.  In most instances, you must
 <tr><td>Template Name</td><td>String</td><td>**Required** The name of the template.</td></tr>
 <tr><td>Template</td><td>String</td><td>**Required** The contents of the template.</td></tr>
 </tbody>
-</table> 
+</table>
+ 
 #### Examples
 
-In this example, the Template Name is `table.tr`and the template is `<tr><td>{{firstname}}</td><td>{{lastname}}</td></tr>`.  In the template itself, variables are surrounded by `{{` and `}}`.  These will be replaced by data values of the same name. 
+In the example below, the Template Name is `table.tr`and the template is `<tr><td>{{firstname}}</td><td>{{lastname}}</td></tr>`.  In the template itself, variables are surrounded by `{{` and `}}`.  These will be replaced by data values of the same name. 
 
 ```javascript
 simplate.set( 'table.tr',  '<tr><td>{{firstname}}</td><td>{{lastname}}</td></tr>' );

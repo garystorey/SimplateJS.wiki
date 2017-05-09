@@ -47,6 +47,7 @@ Link to SimplateJS in your HTML:
 <p>&nbsp;</p>
 *****
 ## API
+
 SimplateJS has three methods: **get** , **set** and **has**.
 
 ### Set Method
